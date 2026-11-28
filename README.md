@@ -161,4 +161,4 @@ prisma/
   `lib/standings.ts`.
 - **Older seasons**: add `firstSeason`/`lastSeason` bounds in `lib/teams.ts`
   for any club that moved or joined (Arizona → Utah is already handled), then
-  run the backfill for that season.
+  run the backfill for that season..
